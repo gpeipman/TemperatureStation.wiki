@@ -49,6 +49,7 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 <tr>
 <th>Reading</th>
 </tr>
+<tr>
 <td>Id</td>
 <td>Unique ID of sensor reading</td>
 </tr>
