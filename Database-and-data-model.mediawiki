@@ -2,6 +2,7 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 
 ==Database==
 <hr size="1" />
+[[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/database-diagram.png|Border]]
 <hr size="1" />
 
 <table>
