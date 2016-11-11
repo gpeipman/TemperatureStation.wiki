@@ -1,0 +1,15 @@
+This page describer hardware part of my solution. For those who feel like home with electronics, things should be very easy. For those who are new to electronics things are not so easy. I was lazy and used simple shortcut - friend who works in industry automation. For him it was piece of cake to get all things connected.
+
+==Electronic components==
+
+I used the following electronics to build this solution:
+
+* RaspberryPi 2
+* DS18B20 thermal sensor (two pieces)
+* DS2482-100
+* MS-DIP/SO10
+* 4.7 KΩ resistor
+
+All needed components should be available in good electronics stores near you. If not then it's always possible to order the components from internet.
+
+[[File:images/raspberrypi-thermal-sensors.jpg|Border]]
