@@ -1,0 +1,3 @@
+Welcome to the Temperature Station wiki!
+
+[[Configuring web application]]
