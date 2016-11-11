@@ -1,5 +1,6 @@
 Contents
 
+* [[Hardware]]
 * [[Architecture of solution]]
 * [[Database]]
 * [[Source code]]
