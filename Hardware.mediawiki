@@ -12,4 +12,4 @@ I used the following electronics to build this solution:
 
 All needed components should be available in good electronics stores near you. If not then it's always possible to order the components from internet.
 
-[[https://github.com/gpeipman/TemperatureStation/blob/master/images/raspberrypi-thermal-sensors.jpg|Border]]
+[[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/raspberrypi-thermal-sensors.jpg|Border]]
