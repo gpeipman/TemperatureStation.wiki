@@ -6,6 +6,7 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 <th colspan="2">Sensor</th>
 </tr>
 </thead>
+<tbody>
 <tr>
 <td>Id</td>
 <td>Id of sensor</td>
@@ -14,9 +15,12 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 <td>Name</td>
 <td>Human understandable name of sensor</td>
 </tr>
+</tbody>
+<thead>
 <tr>
 <th colspan="2">Measurement</th>
 </tr>
+</thead>
 <tr>
 <td>Id</td>
 <td>Unique ID of measuring session</td>
