@@ -1,0 +1,68 @@
+Database contains tables for ASP.NET Identity and sensor measurements. Authentication is important if web application is accessible from public web as web application allows to define new measurings and activate them. I don't describe here ASP.NET Identity data structures but the ones related to measurements.
+
+<table>
+<tr>
+<th colspan="2">Sensor</th>
+</tr>
+<tr>
+<td>Id</td>
+<td>Id of sensor</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Human understandable name of sensor</td>
+</tr>
+<tr>
+<th colspan="2">Measurement</th>
+</tr>
+<tr>
+<td>Id</td>
+<td>Unique ID of measuring session</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Name of measuring session</td>
+</tr>
+<tr>
+<td>IsActive</td>
+<td>Is measuring session currently active</td>
+</tr>
+<tr>
+<th colspan="2">SensorRoleInMeasurement</th>
+</tr>
+<tr>
+<td>Id</td>
+<td>Unique ID of relation</td>
+</tr>
+<tr>
+<td>MeasurementId</td>
+<td>Unique ID of measurement</td>
+</tr>
+<tr>
+<td>Sensor ID</td>
+<td>Unique ID of sensor</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Human understandable name of sensor role</td>
+</tr>
+<tr>
+<th>Reading</th>
+</tr>
+<td>Id</td>
+<td>Unique ID of sensor reading</td>
+</tr>
+<tr>
+<td>ReadingTime</td>
+<td>Timestamp of sensor reading</td>
+</tr>
+<tr>
+<tr>
+<td>Value</td>
+<td>The value of reading</td>
+</tr>
+<tr>
+<td>SensorRoleId</td>
+<td>Sensor role related to reading</td>
+</tr>
+</table>
