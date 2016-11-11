@@ -12,4 +12,12 @@ I used the following electronics to build this solution:
 
 All needed components should be available in good electronics stores near you. If not then it's always possible to order the components from internet.
 
+==Connecting components==
+
+To connect components together one can use excellect guide by Thomas Greno: [[http://raspberrypi.tomasgreno.cz/thermal-sensor-i2c.html|Thermal sensor connected via I2C]. The most important diagram is shown here:
+
+[[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/connecting-components.png|Border]]
+
+It is possible to add even more sensors to Raspberry this way. If needed one can build up also station with let's say 30 thermal sensors. 
+
 [[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/raspberrypi-thermal-sensors.jpg|Border]]
