@@ -22,6 +22,9 @@ To connect components together one can use excellect guide by Thomas Greno: [[ht
 
 It is possible to add even more sensors to Raspberry this way. If needed one can build up also station with let's say 30 thermal sensors. 
 
+==Final solution==
+The photo below shows the device with sensors. This lightgrey box there is to protect electronics and connections so I can take device with sensors to conferences if it doesn't have to measure something important. Also it protects all small parts from rough weather conditions because I use this solution also outside.
+
 <hr size="1" />
 [[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/raspberrypi-thermal-sensors.jpg|Border]]
 <hr size="1" />
