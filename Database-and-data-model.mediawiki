@@ -5,6 +5,10 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 [[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/database-diagram.png|Border]]
 <hr size="1" />
 
+==Data model==
+
+Here is the short descritpion of data model. I'm binding sensor role to reading to avoid adding more fields and more complex relationships. Through sensor role it's easy to find a measurement and sensor.
+
 <table>
 <thead>
 <tr>
