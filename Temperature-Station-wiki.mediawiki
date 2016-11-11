@@ -1,0 +1,5 @@
+Contents
+
+* [[Architecture of solution]]
+* [[Configuring background service]]
+* [[Configuring web application]]
