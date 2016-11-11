@@ -53,7 +53,7 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 <td>Human understandable name of sensor role</td>
 </tr>
 <tr>
-<th>Reading</th>
+<th colspan="2">Reading</th>
 </tr>
 <tr>
 <td>Id</td>
