@@ -1,5 +1,7 @@
 Contents
 
 * [[Architecture of solution]]
+* [[Database]]
+* [[Source code]]
 * [[Configuring background service]]
 * [[Configuring web application]]
