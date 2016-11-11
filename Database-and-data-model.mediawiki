@@ -1,5 +1,9 @@
 Database contains tables for ASP.NET Identity and sensor measurements. Authentication is important if web application is accessible from public web as web application allows to define new measurings and activate them. I don't describe here ASP.NET Identity data structures but the ones related to measurements.
 
+==Database==
+<hr size="1" />
+<hr size="1" />
+
 <table>
 <thead>
 <tr>
