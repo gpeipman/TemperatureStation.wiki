@@ -2,7 +2,7 @@ Contents
 
 * [[Hardware]]
 * [[Architecture of solution]]
-* [[Database]]
+* [[Database and data model]]
 * [[Source code]]
 * [[Configuring background service]]
 * [[Configuring web application]]
