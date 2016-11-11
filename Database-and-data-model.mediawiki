@@ -57,7 +57,6 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 <td>Timestamp of sensor reading</td>
 </tr>
 <tr>
-<tr>
 <td>Value</td>
 <td>The value of reading</td>
 </tr>
