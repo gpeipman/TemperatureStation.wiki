@@ -3,5 +3,6 @@
 '''NB!''' Documentation is under construction!
 
 * [[Hardware]]
+* [[Setting up solution]]
 * [[Architecture and design]]
 * [[Database and data model]]
