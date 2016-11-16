@@ -1,3 +1,10 @@
+=Requirements=
+# Computer with Visual Studio 
+# MSSQL database
+# .NET Core and ASP.NET Core
+# Windows 10 IoT Background Application template
+# IIS with ASP.NET Core support configured
+
 =Deploying and configuring web application=
 # Clone or download TemperatureStation source code
 # Take database creation script from ExternalFiles folder and set up database
