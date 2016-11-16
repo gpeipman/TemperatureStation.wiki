@@ -43,7 +43,7 @@ Here is the short descritpion of data model. I'm binding sensor role to reading 
 <td>Is measuring session currently active</td>
 </tr>
 <tr>
-<th colspan="2">SensorRoleInMeasurement</th>
+<th colspan="2">SensorRole</th>
 </tr>
 <tr>
 <td>Id</td>
