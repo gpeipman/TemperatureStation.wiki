@@ -1,9 +1,9 @@
 Database contains tables for ASP.NET Identity and sensor measurements. Authentication is important if web application is accessible from public web as web application allows to define new measurings and activate them. I don't describe here ASP.NET Identity data structures but the ones related to measurements.
 
 ==Entities==
-* '''Sensor''' - represents sensors used to read data 
+* '''Sensor''' - sensors used to read data
 * '''Measurement''' - measuring session during what sensors are read
-* '''SensorRole''' - the role of sensor in measuring session
+* '''SensorRole''' - the role of sensor in measuring session (Room1, Room2, Kettle1, etc)
 * '''Reading''' - sensor readings
 
 ==Database==
