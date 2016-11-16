@@ -1,0 +1,19 @@
+=Deploying and configuring web application=
+# Clone or download TemperatureStation source code
+# Take database creation script from ExternalFiles folder and set up database
+# Open application settings file and change database connection string
+
+==Deploying from command line==
+# Open web application folder in command prompt
+# Type: dotnet restore
+# Type: dotnet build
+# Go back to command prompt and type: dotnet publish
+# Take files and move them to your web server
+
+==Deploying from Visual Studio==
+
+=Deploying and configuring Windows 10 IoT Service=
+# Clone or download TemperatureStation source code
+# Open it in Visual Studio
+
+=Configuring Azure services=
