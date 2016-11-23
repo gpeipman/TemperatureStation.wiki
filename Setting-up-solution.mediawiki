@@ -25,4 +25,12 @@
 
 ==Configuring logging==
 
+Getting ETW logs work is a little bit tricky and hacky business. 
+
+# Add reference to NuGet package Microsoft.Diagnostics.Tracing.EventSource
+# Build application, get error and take the failed command with copy and paste to some text editor
+# Remove the reference to  Microsoft.Diagnostics.Tracing.EventSource
+# In text editor change file extension from winmdobj to winmd and run the command on command prompt
+# TBC
+
 =Configuring Azure services=
