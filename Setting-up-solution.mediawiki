@@ -23,4 +23,6 @@
 # Clone or download TemperatureStation source code
 # Open it in Visual Studio
 
+==Configuring logging==
+
 =Configuring Azure services=
