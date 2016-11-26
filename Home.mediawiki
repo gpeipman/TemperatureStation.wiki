@@ -2,6 +2,8 @@
 
 '''NB!''' Documentation is under construction!
 
+'''NB!''' Liquid related calculations and UWP apps described at my blog posts about [http://gunnarpeipman.com/?s=beer+iot%3A&searchsubmit=Search Beer IoT] are coming soon!
+
 * [[Hardware]]
 * [[Setting up solution]]
 * [[Architecture and design]]
