@@ -18,10 +18,18 @@
 # Take files and move them to your web server
 
 ==Deploying from Visual Studio==
+# Open solution in Visual Studio
+# Right click on web application project and select Publish...
+# Give name to publishing profile
+# Select publishing type (Azure, WebDeploy, File system)
+# Configure publishing
+# Save profile
+# Click Publish
 
 =Deploying and configuring Windows 10 IoT Service=
 # Clone or download TemperatureStation source code
 # Open it in Visual Studio
+# Right-click on service project and select Properties
 
 ==Configuring logging==
 
