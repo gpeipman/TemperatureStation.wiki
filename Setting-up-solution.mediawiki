@@ -3,7 +3,7 @@
 # MSSQL database
 # .NET Core and ASP.NET Core
 # Windows 10 IoT Background Application template
-# IIS with ASP.NET Core support configured
+# IIS with ASP.NET Core support configured or Linux with .NET Core installed
 
 =Deploying and configuring web application=
 # Clone or download TemperatureStation source code
