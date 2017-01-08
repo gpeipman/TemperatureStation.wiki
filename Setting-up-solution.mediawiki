@@ -35,7 +35,21 @@
 
 '''NB!''' Logging is currently configurable on code level and it will stay like this until I find decent solution for configuration files and their editing in IoT application. Loggers are located in Loggers folder of IoT application.
 
-===ETW logs===
+Currently logger is instantiated in the beginning of Run() method of IoT service Startup task (StartupTask,cs in IoT application root). No dependency injection is currently used. 
+
+```csharp
+public async void Run(IBackgroundTaskInstance taskInstance)
+{
+    _deferral = taskInstance.GetDeferral();
+    taskInstance.Canceled += TaskInstance_Canceled;
+
+    _logger = new SyslogLogger();
+    _logger.Info("Starting weather station service");
+    // ...
+}
+```
+
+===Configuring RaspberryPi for ETW logs===
 Getting ETW logs work is a little bit tricky and hacky business. 
 
 # Add reference to NuGet package Microsoft.Diagnostics.Tracing.EventSource
@@ -43,6 +57,9 @@ Getting ETW logs work is a little bit tricky and hacky business.
 # Remove the reference to  Microsoft.Diagnostics.Tracing.EventSource
 # In text editor change file extension from winmdobj to winmd and run the command on command prompt
 # TBC
+
+===ETW logs===
+ETW logger is defined in TemperatureStationEventSource class that is located in Loggers folder of IoT application. The class doesn't need any additional configuring on code level. 
 
 ===ApplicationInsights logs===
 ApplicationInsights logger is defined in ApplicationInsightsLogger class (Loggers folder of IoT application). Before using it InstrumentationKey must be set in this class. There is string constant called InstrumentationKey for this.
@@ -68,6 +85,7 @@ internal class SyslogLogger : ILogger
     private const string SyslogHost = "192.168.1.2";
     private const int SyslogPort = 514;
     // ...
+}
 ```
 
 ===Fallback logger===
