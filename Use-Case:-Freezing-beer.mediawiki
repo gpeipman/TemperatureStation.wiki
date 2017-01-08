@@ -1,0 +1,10 @@
+Freezing beer to make it stronger was the first real-life use case for TemperatureStation solution. 
+
+==Problem==
+When freezing beer in outside conditions using simple fermenting bucket then there are some challenges to face:
+
+* 20-23 litres / 5.5 gallons of beer cools down slowly
+* opening fermenting bucket means risk of contamination
+* all thermal things happen to beer with big inertia
+
+I don't want to sit next to bucket day or two and open it after every hour to see if ice and sludge are forming. Still I want to know what's going on in bucket wherever I am.
