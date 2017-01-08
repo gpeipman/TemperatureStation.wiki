@@ -1,3 +1,0 @@
-Freezing beer after second fermentation to raise its alcohol content was the first and main use scenario of TemperatureStation solution. Cooling down liquids in fermenting bucket is challenging because freezing takes time and all changes in temperature happen with big inertia. Here is the overview for one beer freezing sessions I lately had.
-
-More to follow ...
