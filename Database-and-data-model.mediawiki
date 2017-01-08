@@ -4,6 +4,7 @@ Database contains tables for ASP.NET Identity and sensor measurements. Authentic
 * '''Sensor''' - sensors used to read data
 * '''Measurement''' - measuring session during what sensors are read
 * '''SensorRole''' - the role of sensor in measuring session (Room1, Room2, Kettle1, etc)
+* '''Calculator''' - special class that provides one or more calculations based on readings or liquid characteristics
 * '''Reading''' - sensor readings
 
 ==Database==
@@ -92,7 +93,26 @@ Here is the short descritpion of data model. I'm binding sensor role to reading 
 <td>Human understandable name of sensor role</td>
 </tr>
 <tr>
-<th colspan="2">Reading</th>
+<th colspan="2">Calculators</th>
+</tr>
+<tr>
+<td>Id</td>
+<td>Unique ID of calculator</td>
+</tr>
+<tr>
+<td>MeasurementId</td>
+<td>Measurement on what calculation is applied</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Name of calculator defined by calculator class attribute</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td>String with calculator parameters</td>
+</tr>
+<tr>
+<th colspan="2">Readings</th>
 </tr>
 <tr>
 <td>Id</td>
