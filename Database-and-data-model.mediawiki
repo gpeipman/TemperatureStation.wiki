@@ -119,6 +119,10 @@ Here is the short descritpion of data model. I'm binding sensor role to reading 
 <td>Unique ID of sensor reading</td>
 </tr>
 <tr>
+<td>ReadingType</td>
+<td>Discriminator field to detect the type of reading (SensorReading or CalculatorReading). SE - Sensor reading, CA - Calculator reading</td>
+</tr>
+<tr>
 <td>ReadingTime</td>
 <td>Timestamp of sensor reading</td>
 </tr>
@@ -129,5 +133,9 @@ Here is the short descritpion of data model. I'm binding sensor role to reading 
 <tr>
 <td>SensorRoleId</td>
 <td>Sensor role related to reading</td>
+</tr>
+<tr>
+<td>CalculatorId</td>
+<td>Calculator related to reading</td>
 </tr>
 </table>
