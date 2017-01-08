@@ -28,3 +28,5 @@ The photo below shows the device with sensors. This lightgrey box there is to pr
 <hr size="1" />
 [[https://raw.githubusercontent.com/wiki/gpeipman/TemperatureStation/images/raspberrypi-thermal-sensors.jpg|Border]]
 <hr size="1" />
+
+It's good idea to keep this lightgrey box closed, specially when measuring something outside in very cold weather. Keep electronics away from rain, snow, wind and direct sun light.
