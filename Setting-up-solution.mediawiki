@@ -47,11 +47,28 @@ Getting ETW logs work is a little bit tricky and hacky business.
 ===ApplicationInsights logs===
 ApplicationInsights logger is defined in ApplicationInsightsLogger class (Loggers folder of IoT application). Before using it InstrumentationKey must be set in this class. There is string constant called InstrumentationKey for this.
 
+```csharp
+internal class ApplicationInsightsLogger : ILogger
+{
+    private const string InstrumentationKey = "key";
+    // ....
+}
+```
+
 ===Syslog logs===
 Syslog logger logs data to Syslog server located somewhere in (usually local) network. Logger is defined in SyslogLogger class (Loggers folder of IoT application). Before using this class two constants must be set:
 
 * SyslogHost - host name or IP of Syslog server
 * SyslogPort - logging port of Syslog server (usually 514)
+
+```csharp
+internal class SyslogLogger : ILogger
+{
+    private const string SyslogClientName = "TemperatureStation";
+    private const string SyslogHost = "192.168.1.2";
+    private const int SyslogPort = 514;
+    // ...
+```
 
 ===Fallback logger===
 FallbackLogger is pseudo-logger that actually doesn't do any logging. It takes in two logger instances. If logging to first logger fails then second one is used. Main scenario for fallback logger is backing up logging when external log server goes down or there are problems with network. 
