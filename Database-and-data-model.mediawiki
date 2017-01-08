@@ -49,6 +49,30 @@ Here is the short descritpion of data model. I'm binding sensor role to reading 
 <td>Is measuring session currently active</td>
 </tr>
 <tr>
+<td>FreezingPoint</td>
+<td>Temperature where liquid starts turning to ice</td>
+</tr>
+<tr>
+<td>CoolingRate</td>
+<td>Heat exchange rate by Newton's Law of Cooling</td>
+</tr>
+<tr>
+<td>OriginalGravity</td>
+<td>Original gravity of fermenting liquid</td>
+</tr>
+<tr>
+<td>FinalGravity</td>
+<td>Final gravity of fermented liquid</td>
+</tr>
+<tr>
+<td>AlcoholVolume</td>
+<td>Alcohol content by volume (ABV)</td>
+</tr>
+<tr>
+<td>AlcoholWeight</td>
+<td>Alcohol content by weight (ABW)</td>
+</tr>
+<tr>
 <th colspan="2">SensorRole</th>
 </tr>
 <tr>
