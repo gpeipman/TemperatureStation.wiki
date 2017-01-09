@@ -9,4 +9,4 @@
 
 ==Use cases==
 
-* [[Use Case: Freezing beer|Freezing beer]]
+* [[UseCaseFreezingBeer|Freezing beer]]
