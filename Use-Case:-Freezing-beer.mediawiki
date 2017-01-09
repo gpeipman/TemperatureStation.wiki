@@ -9,5 +9,8 @@ When freezing beer in outside conditions using simple fermenting bucket then the
 
 I don't want to sit next to bucket day or two and open it after every hour to see if ice and sludge are forming. Still I want to know what's going on in bucket wherever I am.
 
+==Solution==
+It's possible to use TemperatureStation with two sensors to measure beer and ambient temperatures in parallel and see the results on TemperatureStation web site. Raspberry Pi seems to work also under hard conditions (cold, high air humidity). This far longest session when Raspberry Pi was on my balcony was six weeks.
 
-TBC
+==Example==
+I used TemperatureStation to monitor the freezing of one of my Christmas brews that turned out too low on alcohol content. There were some cold days where temperature was between -8 and -13. 
